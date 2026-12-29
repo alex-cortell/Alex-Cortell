@@ -16,7 +16,7 @@
 
 ---
 
-I build applications and set up what runs underneath them: web, servers, networks and games.
+
 
 ## Activity
 
