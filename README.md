@@ -1,64 +1,53 @@
-# Hi, I'm Alex Cortell 👋
+# Alex Cortell
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/alex-cortell)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/)
+**IT Systems and Networking student in València, Spain.** I build the application and set up what runs underneath it: web, servers, networks and games.
 
-I'm an **IT Systems and Network Administration Student** based in València, Spain 🇪🇸.
+[**Portfolio**](https://alex-cortell.github.io/Portfolio/en/) · [**CV (PDF, in Spanish)**](https://alex-cortell.github.io/Portfolio/documents/alexcv.pdf) · [**Email**](mailto:alexcortell45@gmail.com)
 
-Passionate about **system administration, networking, software development and cybersecurity**. I enjoy building practical projects, exploring new technologies and developing solutions that combine infrastructure, automation and software.
+- Studying Sistemas Microinformáticos y Redes at IES La Vereda (2025 – present)
+- IT support internship at Instalaciones Eléctricas Vicente Rubio (May – June 2026)
+- Open to internships and collaborations in web development, networking and systems
 
-Always curious, always learning.
+## Featured projects
 
----
+### [Deadzone: Last Stand](https://github.com/alex-cortell/deadzone-last-stand)
 
-## 💻 Technologies & Tools
+A tactical 3D battle royale made with Godot, in early development. Play it against bots in the browser; an experimental multiplayer room runs on an authoritative server.
 
-**Programming & Web Development**
+[![Deadzone: Last Stand, jumping from the dropship](https://raw.githubusercontent.com/alex-cortell/Portfolio/main/assets/images/deadzone-salto-640.webp)](https://alex-cortell.github.io/deadzone-last-stand/)
 
-[![Skills](https://skillicons.dev/icons?i=python,java,html,css,js,php,flask)](https://skillicons.dev)
+`Godot` `GDScript` `ENet` `WebSocket` `SQLite` `GitHub Actions` · [**Play in the browser**](https://alex-cortell.github.io/deadzone-last-stand/)
 
-**Systems, Infrastructure & Networking**
+### [Global Status](https://github.com/alex-cortell/Global-status)
 
-[![Skills](https://skillicons.dev/icons?i=linux,ubuntu,kali,windows,docker,bash,grafana,powershell)](https://skillicons.dev)
+A local map of earthquakes, tsunamis and other natural hazard alerts. A Python collector reads public sources and sends the data through MQTT and InfluxDB to Grafana.
 
-**Databases & Development Tools**
+`Python` `Docker Compose` `Mosquitto` `Telegraf` `InfluxDB` `Grafana`
 
-[![Skills](https://skillicons.dev/icons?i=mysql,sqlite,git,github,vscode)](https://skillicons.dev)
+### [Construcciones Nova](https://github.com/alex-cortell/Construcciones-nova-Flask)
 
----
+A demo website and shop for a renovation company, with user accounts, cart, quote requests and a local assistant that classifies questions with a TensorFlow model. No real payments.
 
-## 🚀 Featured Projects
+`Python` `Flask` `SQLAlchemy` `SQLite` `TensorFlow`
 
-### Infrastructure & Systems
+## More projects
 
-- [**`global-status`**](https://github.com/alex-cortell/global-status)  
-  Infrastructure monitoring platform built with Docker, MQTT, InfluxDB and Grafana.
+| Project | What it is |
+| --- | --- |
+| [Ethical hacking course](https://github.com/alex-cortell/moodle-alex) | Moodle deployed with Docker and MariaDB, with my own course, activities and rubric |
+| [Construcciones Nova (WordPress)](https://github.com/alex-cortell/Construcciones-nova-wordpress) | The corporate site built on WordPress |
+| [SEC-OPS Prime](https://github.com/alex-cortell/Monitoreo-hacking) | Security operations center interface with a 3D globe, using simulated attack data |
 
-- [**`moodle-alex`**](https://github.com/alex-cortell/moodle-alex)  
-  Moodle deployment and administration using Docker, MariaDB and containerized services.
+## Tools
 
-### Web Development
+**Code and web**
 
-- [**`Construcciones Nova`**](https://github.com/alex-cortell/construcciones-nova)  
-  Website developed with WordPress, featuring business content, services and e-commerce functionality.
+[![Python, JavaScript, Java, HTML, CSS, PHP, Flask, WordPress, Godot](https://skillicons.dev/icons?i=python,js,java,html,css,php,flask,wordpress,godot)](https://skillicons.dev)
 
-- [**`Construcciones Nova – Flask`**](https://github.com/alex-cortell/Construcciones-nova-Flask)  
-  Web application developed with Python and Flask, including templates, forms and user registration.
+**Systems and infrastructure**
 
----
+[![Linux, Ubuntu, Kali, Windows, Bash, PowerShell, Docker, Grafana](https://skillicons.dev/icons?i=linux,ubuntu,kali,windows,bash,powershell,docker,grafana)](https://skillicons.dev)
 
+**Data and workflow**
 
----
-
-
-
-
-## 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=alex-cortell&theme=github_dark" width="100%" />
-</p>
-
-<p align="center">
-</p>
-
+[![MySQL, SQLite, Git, GitHub, GitHub Actions, VS Code](https://skillicons.dev/icons?i=mysql,sqlite,git,github,githubactions,vscode)](https://skillicons.dev)
