@@ -16,6 +16,10 @@ IT Systems and Networking student · València, Spain
 
 I build applications and set up what runs underneath them: web, servers, networks and games.
 
+## Activity
+
+![Animated 3D chart of my commits in public repositories, September to December 2026](skyline.svg)
+
 ## Featured repositories
 
 | Repository | Description | Stack |
